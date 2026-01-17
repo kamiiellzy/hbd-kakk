@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultah Febi 🎉</title>
+
+<style>
+body{margin:0;font-family:Arial,sans-serif}
+.page{
+  display:none;
+  height:100vh;
+  width:100%;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+
+/* PAGE 1 */
+#page1{
+  display:flex;
+  background:linear-gradient(135deg,#a1c4fd,#c2e9fb);
+  color:#fff;
+}
+.game-box button{
+  margin:10px;
+  padding:15px 25px;
+  font-size:18px;
+  border:none;
+  border-radius:12px;
+}
+
+/* PAGE 2 */
+#page2{
+  display:flex;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+.card{
+  background:#fff;
+  padding:25px;
+  border-radius:20px;
+  width:85%;
+  max-width:360px;
+  box-shadow:0 15px 30px rgba(0,0,0,.25);
+  z-index:5;
+}
+.animate{opacity:0;animation:slideFade 1.2s ease forwards}
+.delay1{animation-delay:.5s}
+.delay2{animation-delay:1.2s}
+.delay3{animation-delay:2s}
+.delay4{animation-delay:2.8s}
+@keyframes slideFade{
+  from{transform:translateY(25px);opacity:0}
+  to{transform:translateY(0);opacity:1}
+}
+button{
+  margin-top:15px;
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d6d;
+  color:#fff;
+}
+
+/* BALON */
+.balloon{
+  position:absolute;
+  bottom:-100px;
+  width:40px;
+  height:55px;
+  border-radius:50%;
+  animation:floatUp 6s linear infinite;
+  opacity:.8;
+  z-index:1;
+}
+.balloon::after{
+  content:"";
+  position:absolute;
+  width:2px;
+  height:30px;
+  background:#555;
+  top:55px;
+  left:50%;
+}
+@keyframes floatUp{
+  to{transform:translateY(-120vh)}
+}
+
+/* PAGE 3 */
+#page3{
+  display:flex;
+  background:linear-gradient(135deg,#ffb6c1,#ffc0cb);
+  overflow-y:auto;
+  padding:30px 0;
+}
+.love-box{
+  background:rgba(255,255,255,0.9);
+  padding:25px;
+  border-radius:20px;
+  max-width:420px;
+  box-shadow:0 10px 25px rgba(0,0,0,.2);
+  animation:fadeIn 1.5s ease forwards;
+  text-align:left;
+  z-index:5;
+}
+.love-box h1{text-align:center;color:#ff4d6d}
+.love-box p{line-height:1.7;font-size:15px;margin-bottom:14px}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+/* LOVE JATUH (BELAKANG) */
+.love{
+  position:fixed;
+  top:-20px;
+  font-size:18px;
+  animation:fall linear forwards;
+  opacity:.8;
+  z-index:0;
+}
+@keyframes fall{
+  to{transform:translateY(120vh) rotate(360deg);opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page" id="page1">
+  <div class="game-box">
+    <h1>Nihhh Mini Gamee</h1>
+    <p>Pilih mana yang cakep, ganteng, paket lengkap</p>
+    <button onclick="salah()">🤷 iqbal ramadan</button>
+    <button onclick="benar()">🤷 faikkk</button>
+    <button onclick="salah()">🤷 jepri nikol</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <div class="balloon" style="left:15%;background:#ff4d6d"></div>
+  <div class="balloon" style="left:45%;background:#ffd166;animation-delay:1s"></div>
+  <div class="balloon" style="left:75%;background:#4dabf7;animation-delay:2s"></div>
+
+  <div class="card">
+    <h1 class="animate delay1">🎂 HAPPY BIRTHDAY KAKKKK PRINCESSS 🎉</h1>
+    <h2 class="animate delay2">Febiiie 🥳</h2>
+    <p class="animate delay3">Happy Sweet 15 💖</p>
+    <p class="animate delay4">Semoga makin sehat, bahagia, dan semua impiannya tercapaiiii YANG PALING PENTING BISA JADI DOKTERRR ✨</p>
+    <button onclick="kePage3()" class="animate delay4">Lanjutttt</button>
+    <button onclick="peluk()" class="animate delay4">🫂</button>
+  </div>
+</div>
+
+<!-- PAGE 3 (AMAN, TIDAK DIUBAH) -->
+<div class="page" id="page3">
+  <div class="love-box">
+    <h1>(^o^)</h1>
+
+    <p>🎉 Happy Birthday My Princesss! 🎉</p>
+
+    <p>
+Cieee udah 15th ajaa niii yaaa🩷<br><br>
+ayooo teeruusss makin bijakk, bahagiaaa, dewasaa, dan tentunya semakin lucuuuu 🫶✨<br><br>
+Hari ini yang spesial bukan cuma usiamuu kakkk, tapiii karena akuu bisa ada di samping kamuuu. Akuuu gaaa nyangka lohhh bisaa kenal smaa satu-satunya princess iniii, padahal cumaa berawall darii kamuu kasii jawaban skwk teruss akuu bilang makasiiii, tapii enggaa darii situu dehhh awalnyaa, kayakknyaa darii kamuuu minta sv akuu hahahah, padahall akuuu yang mauu minta sv duluu tapiii gaa tauu nomornyaa, "kenapa gaa tanya temen ajaa??" hmmm maluu ihhh pengennyaa diem-diem gituuu biar kayakk detektif konan wkwkwkw, TAPIII KAMUU TAUU GAA PAS KAMUU MINTA SV AKUU, AKUUU UDAA NEBAKK TAUUUU, EHHH TERNYATAA BUKAN😔😔 SOALNYAA YG PERTAMA YG CHATT KAN SIPA KECIL ITUUU, sudahh pupus tebakankuuu EHHH TIBA-TIBA ADAA YANGG CHATTTT LAGIII DANNN TERNYATAAA KAMUUUU, hhhhakakwkwk.<br><br>
+Terima kasih sudaa datengg dihidupkuuu asekkkk, jangan lupaaa tumbuh menjadi versi terbaikmuuu 🌻<br><br>
+AKUU AKANNN DISAMPINGGG MUUUU. ALWAYS<br><br>
+🥂 Cheers to new decade, love!
+    </p>
+
+    <p><b>I love you, always</b></p>
+  </div>
+</div>
+
+<audio id="musik" src="youLany_212256506.mp3"></audio>
+
+<script>
+const page1=document.getElementById("page1");
+const page2=document.getElementById("page2");
+const page3=document.getElementById("page3");
+const musik=document.getElementById("musik");
+
+page1.style.display="flex";
+musik.volume=1;
+
+function fadeInMusic(){
+  musik.volume=1;
+  musik.play();
+  let v=0;
+  const fade=setInterval(()=>{
+    v+=0.05;
+    if(v>=1){musik.volume=1;clearInterval(fade)}
+    else musik.volume=v;
+  },200);
+}
+
+function salah(){alert("yahaahha Salah! Coba lagiii wleee")}
+function benar(){
+  page1.style.display="none";
+  page2.style.display="flex";
+  fadeInMusic();
+}
+function kePage3(){
+  page2.style.display="none";
+  page3.style.display="flex";
+}
+function peluk(){
+  alert("🤍 🫂🫂🫂🫂🫂🫂 🤍");
+}
+
+/* LOVE JATUH */
+function createLove(){
+  const love=document.createElement("div");
+  love.className="love";
+  love.innerHTML="💖";
+  love.style.left=Math.random()*100+"vw";
+  love.style.animationDuration=(3+Math.random()*3)+"s";
+  document.body.appendChild(love);
+  setTimeout(()=>love.remove(),6000);
+}
+setInterval(createLove,500);
+</script>
+
+</body>
+</html>
